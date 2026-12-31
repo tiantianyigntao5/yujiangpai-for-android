@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "rewriteRelativeImportExtensions": true,
+
+    "target": "ES2022",
+    "module": "Preserve",
+    "lib": ["ESNext"],
+    
+    "types": ["node"],
+  },
+  "include": [
+    "scripts/**/*.ts",
+    "__tests__/**/*.ts",
+    "tsdown.config.ts",
+  ]
+}

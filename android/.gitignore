@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+.turbo/
+coverage/
+temp/
+*.tsbuildinfo
+android/build/
+
+# Signing material and release binaries
+android/keys/
+*.keystore
+*.jks
+*.apk
+
+# Local tooling / editor state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.tmp.*
+__pycache__/
+*.pyc
+*.log
+
+# Environment files
+.env
+.env.*

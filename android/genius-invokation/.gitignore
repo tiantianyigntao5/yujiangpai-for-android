@@ -1,0 +1,16 @@
+node_modules
+
+.vscode/*
+!.vscode/extensions.json
+
+.DS_Store
+
+dist
+temp
+docs/images
+packages/assets-manager/src/data
+packages/csbinding/GiTcg/Proto
+packages/pybinding/src/gitcg/proto
+packages/typings/src/gen/*
+!packages/typings/src/gen/.gitignore
+packages/data-code-analyzer/src/result.json
